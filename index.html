@@ -167,23 +167,21 @@ window.ProjectApp = window.ProjectApp || {
     };
 </script>
 
-<link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg"/><link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png"/><link rel="shortcut icon" type="image/png" href="assets/images/favicon-256.png"/><link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon-180.png"/>
+<link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png?v=20261127-2"/><link rel="shortcut icon" type="image/png" href="assets/images/favicon-256.png?v=20261127-2"/><link rel="apple-touch-icon" sizes="180x180" href="assets/images/favicon-180.png?v=20261127-2"/>
 <script>
 (function () {
   const favicons = {
     light: {
-      svg: 'assets/images/favicon.svg',
-      32: 'assets/images/favicon-32.png',
-      180: 'assets/images/favicon-180.png',
-      256: 'assets/images/favicon-256.png',
-      512: 'assets/images/favicon-512.png'
+      32: 'assets/images/favicon-32.png?v=20261127-2',
+      180: 'assets/images/favicon-180.png?v=20261127-2',
+      256: 'assets/images/favicon-256.png?v=20261127-2',
+      512: 'assets/images/favicon-512.png?v=20261127-2'
     },
     dark: {
-      svg: 'assets/images/favicon.svg',
-      32: 'assets/images/favicon-32.png',
-      180: 'assets/images/favicon-180.png',
-      256: 'assets/images/favicon-256.png',
-      512: 'assets/images/favicon-512.png'
+      32: 'assets/images/favicon-32.png?v=20261127-2',
+      180: 'assets/images/favicon-180.png?v=20261127-2',
+      256: 'assets/images/favicon-256.png?v=20261127-2',
+      512: 'assets/images/favicon-512.png?v=20261127-2'
     }
   };
 
@@ -192,12 +190,6 @@ window.ProjectApp = window.ProjectApp || {
     const theme = isDark ? 'dark' : 'light';
 
     document.querySelectorAll('link[rel~="icon"], link[rel="apple-touch-icon"]').forEach(el => el.remove());
-
-    const iconSvg = document.createElement('link');
-    iconSvg.rel = 'icon';
-    iconSvg.type = 'image/svg+xml';
-    iconSvg.href = favicons[theme].svg;
-    document.head.appendChild(iconSvg);
 
     const icon32 = document.createElement('link');
     icon32.rel = 'icon';
