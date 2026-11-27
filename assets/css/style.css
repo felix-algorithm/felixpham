@@ -2551,7 +2551,7 @@ blockquote {
 
 .count-small {
   letter-spacing: -.02em;
-  font-family: EditorialnewItalic, Arial, sans-serif;
+  font-family: EditorialnewItalic, 'Times New Roman', Georgia, serif;
   font-size: .7vw;
   font-weight: 200;
   line-height: 100%;
@@ -2776,7 +2776,7 @@ blockquote {
 
 .preloader-text {
   letter-spacing: -.03em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 6.6vw;
   font-weight: 200;
   line-height: 120%;
@@ -2803,7 +2803,7 @@ blockquote {
 
 .h1 {
   letter-spacing: -.025em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 10.4vw;
   font-weight: 200;
   line-height: 122%;
@@ -2819,7 +2819,7 @@ blockquote {
   letter-spacing: -.025em;
   -webkit-text-stroke-width: .28px;
   -webkit-text-stroke-color: var(--lemon);
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 2.6vw;
   font-weight: 200;
   line-height: 122%;
@@ -2836,14 +2836,14 @@ blockquote {
 .h2 {
   pointer-events: auto;
   letter-spacing: -.025em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 3.7vw;
   font-weight: 200;
   line-height: 122%;
 }
 
 .h2.has--align-center {
-  font-family: EditorialnewItalic, Arial, sans-serif;
+  font-family: EditorialnewItalic, 'Times New Roman', Georgia, serif;
 }
 
 .h2.has--margin {
@@ -2853,7 +2853,7 @@ blockquote {
 
 .name-xlarge {
   letter-spacing: -.02em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 6.6vw;
   font-weight: 200;
   line-height: 106%;
@@ -2875,7 +2875,7 @@ blockquote {
 
 .name-medium {
   letter-spacing: -.025em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 1.8vw;
   font-weight: 200;
   line-height: 122%;
@@ -2895,7 +2895,7 @@ blockquote {
 
 .name-xsmall {
   letter-spacing: -.025em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 1.3vw;
   font-weight: 200;
   line-height: 122%;
@@ -3117,7 +3117,7 @@ blockquote {
 }
 
 .background-decor {
-  z-index: 10005;
+  z-index: 1;
   grid-column-gap: 32.6vw;
   grid-row-gap: 32.6vw;
   pointer-events: none;
@@ -3205,7 +3205,7 @@ blockquote {
 }
 
 .content-block.is--relative.has--pointer-events-none {
-  z-index: 1;
+  z-index: 2;
   pointer-events: none;
   width: 100vw;
   margin-left: -1.4vw;
@@ -3217,7 +3217,7 @@ blockquote {
 }
 
 .content-block.is--main {
-  z-index: 1;
+  z-index: 2;
   min-height: 100vh;
   position: relative;
 }
@@ -3243,7 +3243,7 @@ blockquote {
 }
 
 .has--style-italic {
-  font-family: EditorialnewItalic, Arial, sans-serif;
+  font-family: EditorialnewItalic, 'Times New Roman', Georgia, serif;
 }
 
 .has--style-italic.has--left-padding {
@@ -3260,7 +3260,7 @@ blockquote {
 
 .preloader-text.is--right .has--style-italic {
   display: inline-block;
-  font-family: Editorialnew, Arial, sans-serif !important;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif !important;
   transform: skewX(-10deg);
   transform-origin: bottom center;
   margin-right: 0.12em;
@@ -3273,7 +3273,7 @@ blockquote {
 
 .odometer-container {
   letter-spacing: -.05em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 6.6vw;
   font-weight: 200;
   line-height: 120%;
@@ -3680,7 +3680,7 @@ blockquote {
 .icons-wrapper {
   justify-content: center;
   align-items: center;
-  display: flex;
+  display: none !important;
   position: absolute;
   inset: 0%;
 }
@@ -4647,24 +4647,19 @@ blockquote {
 }
 
 .background-block {
-  z-index: 1;
+  z-index: 0;
   justify-content: center;
   align-items: center;
   width: 100vw;
   height: 100vh;
-  display: none !important;
-  clip-path: polygon(50% 0%, 50% 0%, 50% 100%, 50% 100%) !important;
-  opacity: 0 !important;
-  pointer-events: none !important;
+  display: flex;
+  pointer-events: none;
   position: absolute;
   inset: 0%;
 }
 
 .background-block.is--on {
-  display: flex !important;
-  clip-path: polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%) !important;
-  opacity: 1 !important;
-  pointer-events: auto !important;
+  pointer-events: none;
 }
 
 .background-block.is--on.has--no-pointer {
@@ -4682,11 +4677,6 @@ blockquote {
   min-width: 100vw;
   height: 100vh;
   position: absolute;
-  display: none !important;
-}
-
-.background-block.is--on .background-project-video {
-  display: block !important;
 }
 
 .swiper-script, .hover-script, .template-script, .switch-script {
@@ -5516,7 +5506,7 @@ blockquote {
 }
 
 .has-style-normal {
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
 }
 
 .press-link {
@@ -6207,7 +6197,7 @@ blockquote {
   letter-spacing: -.025em;
   -webkit-text-stroke-width: .28px;
   -webkit-text-stroke-color: #ffeec8;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 2.6vw;
   font-weight: 200;
   line-height: 122%;
@@ -6288,10 +6278,9 @@ blockquote {
 .player-video {
   pointer-events: auto;
   object-fit: cover;
-  width: 100%;
-  height: 100%;
+  width: 100vw;
+  height: 100vh;
   position: absolute;
-  inset: 0%;
 }
 
 .player-video-block.is--full .player-video,
@@ -6568,7 +6557,7 @@ blockquote {
 
 .play-text {
   letter-spacing: -.02em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 6.6vw;
   font-weight: 200;
   line-height: 106%;
@@ -6584,14 +6573,14 @@ blockquote {
 }
 
 .play-text.has--style-italic {
-  font-family: EditorialnewItalic, Arial, sans-serif;
+  font-family: EditorialnewItalic, 'Times New Roman', Georgia, serif;
   position: absolute;
   inset: 100% 0% auto;
 }
 
 .loading-text {
   letter-spacing: -.02em;
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 6.6vw;
   font-weight: 200;
   line-height: 106%;
@@ -6827,14 +6816,14 @@ blockquote {
 
 .text-logo {
   color: var(--lemon);
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 1.5vw;
   font-weight: 400;
   line-height: 100%;
 }
 
 .text-logo.has--style-italic {
-  font-family: EditorialnewItalicRegular, sans-serif;
+  font-family: EditorialnewItalicRegular, 'Times New Roman', Georgia, serif;
   position: relative;
 }
 
@@ -6904,7 +6893,7 @@ blockquote {
   letter-spacing: -.025em;
   -webkit-text-stroke-width: .28px;
   -webkit-text-stroke-color: var(--lemon);
-  font-family: Editorialnew, Arial, sans-serif;
+  font-family: Editorialnew, 'Times New Roman', Georgia, serif;
   font-size: 2.6vw;
   font-weight: 200;
   line-height: 122%;
@@ -7195,7 +7184,6 @@ blockquote {
   }
 
   .hero-section {
-    z-index: 0;
     margin-bottom: -52px;
   }
 
@@ -7387,7 +7375,7 @@ blockquote {
     color: var(--lemon);
     letter-spacing: -.025em;
     text-transform: capitalize;
-    font-family: Editorialnew, Arial, sans-serif;
+    font-family: Editorialnew, 'Times New Roman', Georgia, serif;
     font-size: 53px;
     font-weight: 200;
     line-height: 122%;
@@ -7756,7 +7744,6 @@ blockquote {
   }
 
   .contact-section {
-    z-index: 1;
     flex: 1;
     position: relative;
   }
@@ -7873,7 +7860,7 @@ blockquote {
 
   .has--style-italic_mobile {
     padding-left: 7px;
-    font-family: EditorialnewItalic, Arial, sans-serif;
+    font-family: EditorialnewItalic, 'Times New Roman', Georgia, serif;
   }
 
   .filter-item {
@@ -8616,7 +8603,7 @@ blockquote {
   .nav-link-2 {
     color: #ffeec8;
     letter-spacing: -.025em;
-    font-family: Editorialnew, Arial, sans-serif;
+    font-family: Editorialnew, 'Times New Roman', Georgia, serif;
     font-size: 13.2vw;
     line-height: 122%;
   }
@@ -9067,6 +9054,7 @@ blockquote {
 
   .navbar {
     min-height: 59px;
+    padding-top: calc(20px + env(safe-area-inset-top, 0px));
   }
 
   .nav-right-block {
@@ -9109,18 +9097,50 @@ blockquote {
     grid-column-gap: 0px;
     grid-row-gap: 0px;
     justify-content: space-between;
+    padding-top: env(safe-area-inset-top, 0px);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .preview-block {
+    aspect-ratio: 3 / 2;
+    background-color: #1e1e1c;
+    border-radius: 3px;
+    height: clamp(88px, 13.8svh, 128px);
+    height: clamp(88px, calc(var(--app-height, 100svh) * 0.138), 128px);
+    max-width: 62vw;
+    justify-content: center;
+    align-items: center;
+    display: flex;
   }
 
   .preview-block.is--top {
-    margin-top: -8vh;
+    margin-top: 0;
   }
 
   .preview-block.is--bottom {
-    margin-bottom: -8vh;
+    margin-bottom: 0;
+  }
+
+  .preview-video-poster {
+    position: relative;
+    inset: auto;
+    width: auto;
+    height: 100%;
+    max-width: 100%;
+    border-radius: 3px;
+    object-fit: contain;
+    object-position: center center;
+    display: block;
   }
 
   .preview-video {
-    filter: brightness(40%);
+    opacity: 0;
+    z-index: 2;
+    pointer-events: auto;
+    position: absolute;
+    inset: 0%;
+    width: 100%;
+    height: 100%;
   }
 
   .svg.is--mobile {
@@ -9132,7 +9152,14 @@ blockquote {
   }
 
   .project-collection {
+    max-height: 100svh;
+    max-height: var(--app-height, 100svh);
     padding-top: 59px;
+  }
+
+  .project-list {
+    height: calc(100svh - 109px - env(safe-area-inset-bottom, 0px));
+    height: calc(var(--app-height, 100svh) - 109px - env(safe-area-inset-bottom, 0px));
   }
 
   .project-grid {
@@ -9152,12 +9179,65 @@ blockquote {
     margin-top: 9px;
   }
 
-  .list-video-block, .list-video {
+  .list-video-block {
+    aspect-ratio: 4 / 3;
     height: 90px;
+  }
+
+  .list-video {
+    height: 90px;
+    object-position: center center;
   }
 
   .footer {
     min-height: 50px;
+  }
+
+  html[data-wf-page="696e26954ee505294b4b8642"] .page-wrapper {
+    height: 100svh;
+    height: var(--app-height, 100svh);
+    max-height: 100svh;
+    max-height: var(--app-height, 100svh);
+    overflow: clip;
+  }
+
+  html[data-wf-page="696e26954ee505294b4b8642"] .hero-section {
+    height: 100svh;
+    height: var(--app-height, 100svh);
+    margin-bottom: 0;
+  }
+
+  html[data-wf-page="696e26954ee505294b4b8642"] .preloader,
+  html[data-wf-page="696e26954ee505294b4b8642"] .content-block.is--main,
+  html[data-wf-page="696e26954ee505294b4b8642"] .swipers-container,
+  html[data-wf-page="696e26954ee505294b4b8642"] .project-swiper,
+  html[data-wf-page="696e26954ee505294b4b8642"] .project-swiper.is--all,
+  html[data-wf-page="696e26954ee505294b4b8642"] .project-swiper.is--tv-film,
+  html[data-wf-page="696e26954ee505294b4b8642"] .project-swiper.is--commercial,
+  html[data-wf-page="696e26954ee505294b4b8642"] .project-swiper.is--editorial,
+  html[data-wf-page="696e26954ee505294b4b8642"] .swiper-slide.is--full-screen,
+  html[data-wf-page="696e26954ee505294b4b8642"] .background-block,
+  html[data-wf-page="696e26954ee505294b4b8642"] .background-project-video,
+  html[data-wf-page="696e26954ee505294b4b8642"] .video-player,
+  html[data-wf-page="696e26954ee505294b4b8642"] .player-mask.is--full,
+  html[data-wf-page="696e26954ee505294b4b8642"] .player-video-block.is--full,
+  html[data-wf-page="696e26954ee505294b4b8642"] .player-container {
+    height: 100svh;
+    height: var(--app-height, 100svh);
+    min-height: 100svh;
+    min-height: var(--app-height, 100svh);
+  }
+
+  html[data-wf-page="696e26954ee505294b4b8642"] .player-block {
+    min-height: 100svh;
+    min-height: var(--app-height, 100svh);
+    padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+
+  html[data-wf-page="696e26954ee505294b4b8642"] .footer {
+    position: absolute;
+    inset: auto 0% 0%;
+    padding-bottom: calc(20px + env(safe-area-inset-bottom, 0px));
   }
 
   .menu-button {
@@ -9848,4 +9928,21 @@ blockquote {
 @media screen and (max-width: 991px) {
   .reportage-block, .poster-block { width: 72vw !important; height: 54vw !important; margin-top: 0 !important; }
   .poster-block.is--large { width: 90vw !important; height: 67.5vw !important; }
+}
+
+.vn-underdot {
+  position: relative;
+  display: inline-block;
+}
+.vn-underdot::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0.03em;
+  width: 0.075em;
+  height: 0.075em;
+  border-radius: 50%;
+  background-color: currentColor;
+  transform: translateX(-50%);
+  pointer-events: none;
 }
