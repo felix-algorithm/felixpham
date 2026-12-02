@@ -4448,11 +4448,15 @@ blockquote {
 
 .player-container {
   z-index: 30;
-  background-color: #000;
+  background-color: transparent;
   width: 100vw;
   min-width: 100vw;
   height: 100vh;
   position: absolute;
+}
+
+.player-mask.is--full .player-container {
+  background-color: #000;
 }
 
 .content-navigation {
@@ -4677,6 +4681,16 @@ blockquote {
   min-width: 100vw;
   height: 100vh;
   position: absolute;
+}
+
+.background-mirror-canvas {
+  filter: brightness(60%);
+  object-fit: cover;
+  width: 100vw;
+  min-width: 100vw;
+  height: 100vh;
+  position: absolute;
+  pointer-events: none;
 }
 
 .swiper-script, .hover-script, .template-script, .switch-script {
@@ -9218,6 +9232,7 @@ blockquote {
   html[data-wf-page="696e26954ee505294b4b8642"] .swiper-slide.is--full-screen,
   html[data-wf-page="696e26954ee505294b4b8642"] .background-block,
   html[data-wf-page="696e26954ee505294b4b8642"] .background-project-video,
+  html[data-wf-page="696e26954ee505294b4b8642"] .background-mirror-canvas,
   html[data-wf-page="696e26954ee505294b4b8642"] .video-player,
   html[data-wf-page="696e26954ee505294b4b8642"] .player-mask.is--full,
   html[data-wf-page="696e26954ee505294b4b8642"] .player-video-block.is--full,
