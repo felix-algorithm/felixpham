@@ -9213,8 +9213,7 @@ document.addEventListener('DOMContentLoaded', async function() {
             return;
         }
 
-        const timeline = gsap.timeline({ delay: 0.05 });
-        timeline.timeScale(2.15);
+        const timeline = gsap.timeline({ delay: 1 });
         const responsiveValues = getResponsiveValues();
         const textInner = document.querySelector('.preloader-text-inner');
         const leftImageBlock = document.querySelector('.preloader-image-block.is--left');
@@ -9410,12 +9409,12 @@ if (textInner) gsap.set(textInner, { y: '0%' });
                 if (logicalPrevSlide) {
                     gsap.set(logicalPrevSlide, { visibility: 'visible' });
                 }
-            }, 'odometerStart+=3.9');
+            }, 'odometerStart+=5.8');
 
-            timeline.set(preloader, { opacity: '0', display: 'none' }, 'odometerStart+=3.8');
+            timeline.to(preloader, { opacity: '0', duration: 0 }, 'odometerStart+=4.6');
         }
 
-        timeline.set('.blocked-block', { pointerEvents: 'none', display: 'none' }, 'odometerStart+=3.8');
+        timeline.set('.blocked-block', { pointerEvents: 'none' }, 'odometerStart+=5.5');
 
         timeline.add(() => {
             window.ProjectApp._preloaderDone = true;
@@ -9433,11 +9432,11 @@ if (textInner) gsap.set(textInner, { y: '0%' });
             }
 
             ProjectApp.bgVideoMirror?.drawNow();
-        }, 'odometerStart+=3.8');
+        }, 'odometerStart+=4.8');
 
         timeline.add(() => {
             sessionStorage.setItem('hasVisited', 'true');
-        }, 'odometerStart+=2.5');
+        }, 'odometerStart+=5.5');
 
         function animateOdometer() {
             const odometer = document.querySelector('.odometer');
@@ -9495,8 +9494,8 @@ if (textInner) gsap.set(textInner, { y: '0%' });
                     gsap.set(digitStrip, { y: 0 });
                 }
 
-                const delay = digitIndex === 0 ? 0.02 : 0;
-                const duration = digitIndex === 0 ? 0.62 : 0.58;
+                const delay = digitIndex === 0 ? 0.05 : 0;
+                const duration = digitIndex === 0 ? 1.3 : 1.25;
 
                 gsap.to(digitStrip, {
                     y: targetY,
