@@ -4443,6 +4443,7 @@ blockquote {
 .popup-wrapper {
   z-index: 2;
   pointer-events: auto;
+  clip-path: inset(0% 0% 0% 100%);
   background-color: #1e1e1c;
   width: 26vw;
   padding: 1.6vw 1.4vw;
@@ -4586,7 +4587,6 @@ blockquote {
 }
 
 .background-mirror-canvas {
-  filter: brightness(60%);
   object-fit: cover;
   width: 100vw;
   min-width: 100vw;
@@ -6224,13 +6224,8 @@ blockquote {
 }
 
 .noise-overlay {
-  z-index: 10020;
-  mix-blend-mode: darken;
-  object-fit: cover;
-  width: 100vw;
-  height: 100vh;
-  position: fixed;
-  inset: 0%;
+  display: none;
+  pointer-events: none;
 }
 
 .code-embed, .all-pages-script, .list-js, .switch-js, .reportage-js, .animation-js, .swiper-animation-3, .swiper-script-3, .list-script-3, .filter-switch-script-3, .count-script-3, .archive-js, .about-page-1, .about-page-2, .allpages-js, .switch-before, .other, .count-js, .script-wrap {
@@ -6707,11 +6702,8 @@ blockquote {
 }
 
 .noise-move {
-  mix-blend-mode: color-dodge;
-  width: 100vw;
-  height: 100vh;
-  position: fixed;
-  inset: 0%;
+  display: none;
+  pointer-events: none;
 }
 
 .animations-js {
@@ -6819,11 +6811,8 @@ blockquote {
 }
 
 .noise-animation {
-  mix-blend-mode: color-dodge;
-  width: 100vw;
-  height: 100vh;
-  position: fixed;
-  inset: 0%;
+  display: none;
+  pointer-events: none;
 }
 
 .archive-image_mobile {

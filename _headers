@@ -7,6 +7,10 @@
 /assets/images/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 
+/assets/videos/hls/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+  Access-Control-Allow-Origin: *
+
 /assets/videos/*
   Cache-Control: public, max-age=604800, stale-while-revalidate=86400
 
